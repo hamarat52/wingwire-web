@@ -1,6 +1,8 @@
 # wingwire-web
 
-WingWire'ın bağımsız tanıtım sayfası: **https://wingwire.hamaratlabs.com/**
+> **WingWire'ın canlı sitesi: https://hamaratlabs.com/wingwire** (ürün kaydı: https://hamaratlabs.com/uretiyorum/wingwire).
+> Bu tanıtım sayfası 2026-10-20'de hamaratlabs.com içine taşındı (`hamaratlabs-web/src/wingwire-site/`).
+> Bu repo ilk bağımsız sürümün kaynağı olarak duruyor; eski ayrı alan adı artık kullanılmıyor.
 
 WingWire, kendi yapay zekâ ajanına Android'den bağlanmanı sağlayan uygulama: sohbet et, onay ver, gerekince ajan seni arasın. Bu repo yalnız tek sayfalık landing page'i içerir (uygulama henüz yayında değil; sayfadaki "Yakında" düğmeleri bilinçli olarak tıklanmaz).
 
